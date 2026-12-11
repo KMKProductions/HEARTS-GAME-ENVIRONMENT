@@ -22,6 +22,8 @@ checkpoints/
 wandb/
 lightning_logs/
 *.ckpt
+# Games you played with play_and_record.py; train.py reads them, the agent doesn't need them.
+human_games/
 
 # Editors and operating systems.
 .DS_Store
