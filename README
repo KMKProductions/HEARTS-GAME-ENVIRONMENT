@@ -1,0 +1,16 @@
+DESIGN GOAL:
+
+I wanted to create a human-like agent in the Hearts game. I wanted the agent to make the best plays based on the other player's decisions and the cards held in hand. I wanted the agent to feel human-like and be willing to dynamically switch 
+between safe and risky playstyles.
+
+REFLECTION:
+
+I used techniques like memorization, lookahead, and style tracking to achieve this. By using memorization, the agent keeps track of the cards played, who played what cards, and what the results of each play were. It uses that data to estimate what cards are
+still in play and make decisions to account for that. Using lookAhead made the agent's decision-making more potent. Style tracking allows the agent to pick up on each opponent's style of play, memorize their moves, predict
+what that player will do, and respond to those playstyles accordingly. For example, if the agent notices that a player is trying to shoot the moon, the agent will switch up their strategy to stop that player. Additionally, if the player
+notices that they have a solid chance at winning by shooting the moon, the agent will adopt that playstyle but stop if it's no longer possible. I also used a bit of agent training.
+
+AI DISCLOSURE:
+
+I used Claude Code as a coding agent in this assignment. It helped implement ideas, modify code, run tests, and return evaluation reports. It also helped with agent training. Overall, the coding agent helped a lot and made creating this agent a much
+more effecient expereince that resulted in a much better result had I not used it.
